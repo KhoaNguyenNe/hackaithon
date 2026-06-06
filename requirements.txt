@@ -1,0 +1,10 @@
+pandas
+numpy
+tqdm
+transformers
+torch
+torchvision
+sentencepiece
+accelerate
+pillow
+huggingface_hub

@@ -1,0 +1,201 @@
+﻿qid,question,A,B,C,D
+1,Kết quả của 18 × 7 là bao nhiêu?,136,126,146,116
+2,"Một lớp có 36 sinh viên, trong đó 2/3 là nữ. Số sinh viên nữ là bao nhiêu?",24,22,18,20
+3,Giá trị của x trong phương trình 3x + 5 = 20 là bao nhiêu?,4,6,5,3
+4,Diện tích hình chữ nhật có chiều dài 12 cm và chiều rộng 5 cm là bao nhiêu?,34 cm²,60 cm²,17 cm²,120 cm²
+5,Một tam giác có đáy 10 cm và chiều cao 8 cm. Diện tích tam giác là bao nhiêu?,40 cm²,80 cm²,100 cm²,20 cm²
+6,Số nào là số nguyên tố?,27,33,29,21
+7,Nếu a = 4 và b = 7 thì giá trị của 2a + 3b là bao nhiêu?,29,27,25,31
+8,Phân số 18/24 rút gọn bằng phân số nào?,4-Mar,6-May,3-Feb,5-Apr
+9,"Trung bình cộng của 6, 8, 10 và 12 là bao nhiêu?",8,10,9,11
+10,"Trong một buổi sinh hoạt học thuật của khoa, ban tổ chức chuẩn bị 96 phiếu khảo sát cho sinh viên. Sau phần giới thiệu, 1/4 số phiếu được phát cho nhóm năm nhất, 3/8 số phiếu được phát cho nhóm năm hai, số còn lại phát cho nhóm năm ba. Nếu mỗi sinh viên chỉ nhận một phiếu và không có phiếu bị hỏng, số phiếu mà nhóm năm ba nhận được là bao nhiêu?",36,42,24,30
+11,Kết quả của 2^5 là bao nhiêu?,25,16,32,10
+12,Số đối của -17 là số nào?,34,17,0,-17
+13,Một cửa hàng giảm giá 20% cho sản phẩm giá 250.000 đồng. Số tiền được giảm là bao nhiêu?,60.000 đồng,40.000 đồng,25.000 đồng,50.000 đồng
+14,Chu vi hình vuông có cạnh 9 cm là bao nhiêu?,36 cm,81 cm,27 cm,18 cm
+15,Nghiệm của phương trình x - 12 = 35 là bao nhiêu?,23,37,57,47
+16,Kết quả của 45 chia cho 5 là bao nhiêu?,10,7,9,8
+17,"Trong hệ trục tọa độ, điểm A(2; 3) có hoành độ là bao nhiêu?",3,6,5,2
+18,Nếu 5 quyển vở giá 40.000 đồng thì 1 quyển vở giá bao nhiêu?,7.000 đồng,9.000 đồng,6.000 đồng,8.000 đồng
+19,Góc vuông có số đo bằng bao nhiêu độ?,180°,90°,60°,45°
+20,"Một chi đoàn dự kiến chia 120 phần quà thành các túi bằng nhau để trao trong hoạt động tình nguyện. Ban đầu dự kiến mỗi túi có 6 phần quà, nhưng sau khi kiểm tra lại số lượng người nhận, ban tổ chức muốn mỗi túi có 8 phần quà để thuận tiện vận chuyển. Nếu dùng toàn bộ 120 phần quà và không làm dư phần nào, số túi quà sau khi thay đổi phương án sẽ ít hơn phương án ban đầu bao nhiêu túi?",5 túi,10 túi,15 túi,20 túi
+21,Căn bậc hai số học của 81 là bao nhiêu?,-9,9,18,0
+22,Kết quả của 15% của 200 là bao nhiêu?,15,45,30,20
+23,"Dãy số 2, 4, 6, 8, ... là dãy số gì?",Dãy số chẵn,Dãy số giảm,Dãy số nguyên tố,Dãy số lẻ
+24,Nếu x/4 = 9 thì x bằng bao nhiêu?,36,45,13,27
+25,"Một hình tròn có bán kính 3 cm. Lấy π ≈ 3,14, diện tích hình tròn gần bằng bao nhiêu?","28,26 cm²","9,42 cm²","18,84 cm²","37,68 cm²"
+26,"Số lớn nhất trong các số 0,75; 2/3; 0,7; 3/5 là số nào?",3-Feb,5-Mar,"0,75","0,7"
+27,Kết quả của |−25| là bao nhiêu?,50,25,0,-25
+28,Một xe đi 150 km trong 3 giờ. Vận tốc trung bình của xe là bao nhiêu?,40 km/h,60 km/h,30 km/h,50 km/h
+29,Nếu 4x = 28 thì x bằng bao nhiêu?,9,7,6,8
+30,"Trong một kế hoạch truyền thông cho hoạt động của Liên chi Hội, nhóm phụ trách dự kiến đăng 5 bài trong tuần đầu, 7 bài trong tuần thứ hai và 9 bài trong tuần thứ ba. Nếu quy luật tăng số bài đăng giữa các tuần không đổi, tuần thứ tư nhóm cần đăng bao nhiêu bài để tiếp tục đúng quy luật?",10 bài,11 bài,12 bài,13 bài
+31,Tổng các góc trong một tam giác bằng bao nhiêu?,180°,90°,360°,120°
+32,Kết quả của 7² + 6 là bao nhiêu?,43,60,55,49
+33,Số 0 có phải là số nguyên không?,Có,Không,Chỉ là số tự nhiên,Chỉ là số hữu tỉ âm
+34,"Một lớp có 50 sinh viên, 60% tham gia khảo sát. Số sinh viên tham gia khảo sát là bao nhiêu?",25,35,20,30
+35,Mẫu số chung nhỏ nhất của 1/6 và 1/8 là bao nhiêu?,18,24,12,48
+36,Nếu y = 2x + 1 và x = 5 thì y bằng bao nhiêu?,10,11,12,9
+37,Một số tăng từ 80 lên 100. Mức tăng là bao nhiêu phần trăm so với ban đầu?,25%,20%,30%,40%
+38,Hình bình hành có đáy 14 cm và chiều cao 6 cm. Diện tích là bao nhiêu?,20 cm²,84 cm²,42 cm²,168 cm²
+39,Kết quả của 1000 - 375 là bao nhiêu?,575,525,675,625
+40,"Trong một cuộc thi học thuật, ban tổ chức có 5 đội thi, mỗi đội có 4 thành viên. Sau vòng sơ loại, có thêm 3 cộng tác viên được phân công hỗ trợ mỗi đội lọt vào chung kết. Nếu có 2 đội vào chung kết và mỗi đội vẫn giữ nguyên số thành viên ban đầu, tổng số người trực tiếp tham gia ở vòng chung kết, gồm thí sinh và cộng tác viên hỗ trợ, là bao nhiêu?",20 người,16 người,18 người,14 người
+41,Đơn vị đo lực trong hệ SI là gì?,Ampe,Niutơn,Jun,Oát
+42,Công thức tính vận tốc khi biết quãng đường s và thời gian t là gì?,v = s.t,v = t/s,v = s/t,v = s + t
+43,Một vật chuyển động đều đi được 60 m trong 12 s. Vận tốc của vật là bao nhiêu?,6 m/s,4 m/s,5 m/s,3 m/s
+44,Dụng cụ dùng để đo cường độ dòng điện là gì?,Lực kế,Vôn kế,Nhiệt kế,Ampe kế
+45,Nguồn sáng là vật có đặc điểm nào?,Chỉ phản xạ âm thanh,Tự phát ra ánh sáng,Luôn có màu trắng,Chỉ hấp thụ nhiệt
+46,Đơn vị đo hiệu điện thế là gì?,Niutơn,Vôn,Mét,Ampe
+47,"Khi kéo giãn một lò xo trong giới hạn đàn hồi, lực đàn hồi có xu hướng như thế nào?",Làm khối lượng tăng,Đưa lò xo về trạng thái ban đầu,Làm nhiệt độ giảm về 0,Làm lò xo biến mất
+48,Nhiệt kế thường dùng để đo đại lượng nào?,Nhiệt độ,Lực,Khối lượng,Cường độ dòng điện
+49,Âm thanh truyền tốt nhất trong môi trường nào dưới đây?,Khoảng trống tuyệt đối,Chân không,Không khí loãng,Chất rắn
+50,"Trong một buổi trải nghiệm STEM, nhóm sinh viên thiết kế xe mô hình chạy bằng pin. Xe đi được 24 mét trong 6 giây trên mặt sàn phẳng, sau đó nhóm thay pin yếu hơn khiến xe đi chậm lại. Nếu chỉ xét giai đoạn đầu và coi xe chuyển động đều, vận tốc trung bình của xe trong giai đoạn đầu là bao nhiêu?",3 m/s,4 m/s,6 m/s,2 m/s
+51,Trọng lực là lực hút của vật thể nào tác dụng lên vật?,Nam châm,Trái Đất,Mặt Trăng,Mặt Trời
+52,Đơn vị đo công suất là gì?,Jun,Kilôgam,Mét,Oát
+53,"Công thức liên hệ giữa khối lượng riêng D, khối lượng m và thể tích V là gì?",D = m/V,D = m + V,D = m.V,D = V/m
+54,Một bóng đèn ghi 220V nghĩa là đại lượng nào của bóng đèn bằng 220V?,Cường độ dòng điện định mức,Công suất định mức,Điện trở định mức,Hiệu điện thế định mức
+55,Vật nào sau đây là vật dẫn điện tốt?,Cao su,Gỗ khô,Đồng,Nhựa
+56,Sự bay hơi là quá trình chất lỏng chuyển sang trạng thái nào?,Rắn,Plasma,Lỏng khác,Khí
+57,Gương phẳng tạo ảnh có đặc điểm nào?,Ảnh thật và hứng được trên màn,Ảnh ảo và bằng vật,Ảnh luôn lớn gấp đôi vật,Ảnh luôn nhỏ hơn vật
+58,"Khi tần số dao động càng lớn, âm nghe được thường có đặc điểm nào?",Càng bổng,Càng nhỏ,Không truyền được,Càng trầm
+59,Định luật Ôm cho đoạn mạch được viết như thế nào?,U = I/R,R = U.I,I = R/U,I = U/R
+60,"Một nhóm cộng tác viên lắp mạch điện đơn giản để trang trí gian hàng Hội trại. Mạch gồm một nguồn điện, một công tắc và một bóng đèn. Khi công tắc mở, bóng đèn không sáng; khi công tắc đóng, bóng đèn sáng ổn định. Kết luận nào sau đây đúng nhất về vai trò của công tắc trong mạch điện này?",Công tắc làm mất điện trở của dây dẫn,Công tắc làm tăng khối lượng bóng đèn,Công tắc biến điện năng thành hóa năng,Công tắc dùng để đóng hoặc ngắt dòng điện
+61,Đơn vị đo điện trở là gì?,Vôn,Ampe,Oát,Ôm
+62,Công cơ học phụ thuộc vào lực tác dụng và đại lượng nào?,Thời gian nghỉ,Nhiệt độ phòng,Quãng đường dịch chuyển theo phương lực,Màu sắc của vật
+63,Năng lượng không tự sinh ra hoặc tự mất đi mà chỉ chuyển hóa từ dạng này sang dạng khác là nội dung của định luật nào?,Định luật phản xạ ánh sáng,Định luật bảo toàn khối lượng trong hóa học,Định luật bảo toàn năng lượng,Định luật truyền thẳng ánh sáng
+64,Lực ma sát trượt xuất hiện khi nào?,Khi vật đứng yên tuyệt đối trong chân không,Khi một vật trượt trên bề mặt vật khác,Khi nước đông đặc,Khi ánh sáng truyền qua nước
+65,Máy cơ đơn giản nào giúp thay đổi hướng của lực kéo?,Bình chia độ,Ròng rọc cố định,Ampe kế,Nhiệt kế
+66,"Một vật có khối lượng 2 kg. Lấy g ≈ 10 N/kg, trọng lượng của vật là bao nhiêu?",20 N,10 N,2 N,200 N
+67,"Khi đun nước, nhiệt năng được truyền chủ yếu từ bếp sang ấm bằng hình thức nào qua đáy ấm kim loại?",Phản xạ âm,Nhiễm từ,Dẫn nhiệt,Khúc xạ
+68,Ánh sáng truyền theo đường nào trong môi trường trong suốt và đồng tính?,Đường xoắn ốc,Đường gấp khúc liên tục,Đường thẳng,Đường cong bất kỳ
+69,Độ to của âm phụ thuộc chủ yếu vào yếu tố nào?,Biên độ dao động,Chiều dài phòng học,Màu của nguồn âm,Khối lượng người nghe
+70,"Trong hoạt động tuyên truyền tiết kiệm điện tại ký túc xá, một nhóm sinh viên giải thích rằng việc tắt thiết bị khi không sử dụng giúp giảm điện năng tiêu thụ. Nếu một bóng đèn công suất 20 W được tắt sớm hơn 5 giờ mỗi ngày, điện năng tiết kiệm mỗi ngày là bao nhiêu Wh?",50 Wh,25 Wh,100 Wh,200 Wh
+71,Hiện tượng khúc xạ ánh sáng xảy ra khi ánh sáng đi qua đâu?,Trong chân không tuyệt đối không đổi,Trong một tấm gỗ đục,Khi âm truyền qua nước,Từ môi trường này sang môi trường khác
+72,Lực kế dùng để đo đại lượng nào?,Nhiệt độ,Áp suất khí quyển,Lực,Thời gian
+73,Áp suất được tính bằng công thức nào?,p = F.S,p = F + S,p = F/S,p = S/F
+74,Một vật nổi trên mặt nước khi lực đẩy Ác-si-mét như thế nào so với trọng lượng của vật ở trạng thái cân bằng?,Luôn bằng 0,Nhỏ hơn trọng lượng,Luôn lớn vô hạn,Bằng trọng lượng
+75,Pin trong mạch điện có vai trò chính là gì?,Đo nhiệt độ,Cung cấp năng lượng điện,Làm mát dây dẫn,Hấp thụ ánh sáng
+76,Vật liệu nào thường dùng để cách điện?,Cao su,Sắt,Nhôm,Đồng
+77,"Một người đi bộ với vận tốc 1,5 m/s trong 10 phút. Quãng đường người đó đi được là bao nhiêu?",150 m,900 m,600 m,90 m
+78,"Khi đặt một vật trước gương phẳng, khoảng cách từ ảnh đến gương như thế nào so với khoảng cách từ vật đến gương?",Gấp đôi,Bằng một nửa,Không xác định,Bằng nhau
+79,Cường độ dòng điện trong mạch nối tiếp có đặc điểm nào?,Bằng nhau tại mọi điểm trong mạch,Luôn bằng 0,Chỉ có ở cực dương,Tăng dần qua từng bóng đèn
+80,"Trong ngày hội khoa học trẻ, ban tổ chức yêu cầu các đội trình bày thí nghiệm an toàn, có ghi rõ dụng cụ, cách tiến hành và hiện tượng quan sát được. Một đội muốn chứng minh sự truyền thẳng của ánh sáng bằng đèn pin, tấm bìa có lỗ nhỏ và màn chắn. Để thí nghiệm đạt mục tiêu, điều kiện quan trọng nhất là gì?",Đèn pin phải phát ra âm thanh lớn,Ánh sáng truyền trong môi trường trong suốt và đồng tính,Màn chắn phải được đun nóng trước,Tấm bìa phải làm bằng kim loại nặng
+81,Kí hiệu hóa học của nguyên tố oxi là gì?,Og,O,Oi,Ox
+82,Nước có công thức hóa học là gì?,CO2,O2,H2O,NaCl
+83,Chất nào sau đây là muối ăn?,NaCl,CaCO3,HCl,NaOH
+84,Dung dịch có pH nhỏ hơn 7 thường có tính chất gì?,Trung tính tuyệt đối,Không có ion,Tính axit,Tính bazơ
+85,Kí hiệu hóa học của natri là gì?,Nt,Ni,N,Na
+86,Phản ứng giữa axit và bazơ tạo ra muối và chất nào?,Oxi,Cacbon,Nước,Hiđro
+87,Chất khí cần thiết cho sự cháy thông thường là khí nào?,Nitơ,Oxi,Cacbon đioxit,Heli
+88,Nguyên tử gồm hạt nhân và thành phần nào chuyển động xung quanh hạt nhân?,Phân tử nước,Tinh thể muối,Ion clorua,Electron
+89,Công thức hóa học của khí cacbon đioxit là gì?,CaO,C2O,CO,CO2
+90,"Trong một hoạt động truyền thông bảo vệ môi trường, nhóm sinh viên giải thích hiện tượng một số đồ vật bằng sắt để ngoài trời lâu ngày bị gỉ. Quá trình này liên quan đến việc sắt phản ứng với oxi và hơi nước trong không khí, tạo thành lớp gỉ sắt trên bề mặt. Hiện tượng đó thuộc loại biến đổi nào?",Sự bay hơi vì sắt chuyển thành khí,Biến đổi vật lí vì chỉ thay đổi hình dạng,Sự hòa tan vì sắt biến mất trong nước,Biến đổi hóa học vì tạo chất mới
+91,Kí hiệu hóa học của sắt là gì?,Si,S,F,Fe
+92,"Hợp chất gồm hai nguyên tố, trong đó có oxi, thường được gọi là gì?",Muối,Bazơ,Axit,Oxit
+93,Dung dịch NaOH thuộc loại chất nào?,Khí hiếm,Bazơ,Axit,Muối trung hòa
+94,Kim loại nào sau đây có kí hiệu hóa học là Cu?,Canxi,Cacbon,Clo,Đồng
+95,Phân tử oxi gồm mấy nguyên tử oxi?,1,4,3,2
+96,Chất nào thường dùng để nhận biết dung dịch axit và bazơ trong phòng thí nghiệm phổ thông?,Dầu ăn,Giấy quỳ tím,Cát khô,Muối ăn rắn
+97,"Khi đốt cháy hoàn toàn cacbon trong oxi, sản phẩm chính là gì?",NaCl,CaO,H2O,CO2
+98,Số proton trong hạt nhân nguyên tử được gọi là gì?,Số khối phân tử,Độ tan,Nhiệt độ sôi,Số hiệu nguyên tử
+99,Chất nào sau đây là đơn chất?,CO2,H2O,O2,NaCl
+100,"Trong buổi tập huấn an toàn phòng thí nghiệm cho câu lạc bộ học thuật, giảng viên nhắc sinh viên không được tự ý trộn hóa chất khi chưa biết tính chất của chúng. Một bạn muốn kiểm tra một dung dịch chưa rõ là axit hay bazơ bằng giấy quỳ tím. Nếu giấy quỳ tím chuyển sang màu đỏ, kết luận phù hợp nhất là gì?",Dung dịch chắc chắn là nước cất,Dung dịch có tính bazơ,Dung dịch không có bất kỳ ion nào,Dung dịch có tính axit
+101,Kí hiệu hóa học của clo là gì?,Ca,C,Cl,Co
+102,Phản ứng hóa học có dấu hiệu nào sau đây?,Chỉ thay đổi vị trí đồ vật,Tạo chất mới,Chỉ thay đổi cách sắp xếp sách,Chỉ thay đổi kích thước do cắt nhỏ
+103,Công thức hóa học của axit clohiđric là gì?,H2SO4,HCl,KCl,NaOH
+104,Ion mang điện tích dương được gọi là gì?,Electron tự do,Cation,Phân tử trung hòa,Anion
+105,Chất nào sau đây là bazơ?,HCl,O2,CO2,NaOH
+106,"Khi hòa tan muối ăn vào nước, hiện tượng chủ yếu là gì?",Tạo ra lửa,Muối phân tán trong nước tạo dung dịch,Muối biến thành kim loại natri,Nước biến thành khí oxi
+107,Kí hiệu hóa học của canxi là gì?,Cl,Ca,C,Cu
+108,Phản ứng tỏa nhiệt là phản ứng có đặc điểm nào?,Không liên quan đến năng lượng,Giải phóng nhiệt ra môi trường,Luôn làm nhiệt độ bằng 0,Chỉ xảy ra trong chân không
+109,Khí hiđro có công thức phân tử là gì?,H2O,H2,He,H
+110,"Trong chiến dịch tuyên truyền phân loại rác, một nhóm sinh viên nêu ví dụ: giấy bị xé nhỏ, chai nhựa bị bóp méo và nước đá tan thành nước đều không tạo ra chất mới; trong khi thức ăn ôi thiu hoặc sắt bị gỉ lại tạo ra chất mới. Theo cách phân loại này, hiện tượng nước đá tan thành nước thuộc loại nào?",Biến đổi hóa học,Phản ứng trung hòa,Biến đổi vật lí,Phản ứng cháy
+111,Chất nào có công thức CaCO3?,Axit nitric,Natri clorua,Canxi cacbonat,Natri hiđroxit
+112,"Trong bảng tuần hoàn, các nguyên tố được sắp xếp chủ yếu theo đại lượng nào tăng dần?",Số hiệu nguyên tử,Nhiệt độ phòng,Màu sắc,Khối lượng nước
+113,Độ tan của một chất cho biết điều gì?,Màu sắc của chất,Khả năng chất đó tan trong dung môi ở điều kiện xác định,Độ cứng của kim loại,Khối lượng của Trái Đất
+114,Chất nào sau đây là axit?,NaOH,KOH,CaO,H2SO4
+115,Phản ứng trung hòa là phản ứng giữa những chất nào?,Nước và cát,Oxi và khí hiếm,Kim loại và giấy,Axit và bazơ
+116,"Khi đốt nến, phần sáp nến tham gia phản ứng cháy chủ yếu với chất nào trong không khí?",Nitơ,Hơi nước,Oxi,Argon
+117,Nguyên tố cacbon có kí hiệu hóa học là gì?,Co,Ca,C,Cl
+118,Dung dịch có pH bằng 7 thường được xem là gì?,Axit mạnh,Chất oxi hóa mạnh,Trung tính,Bazơ mạnh
+119,Sự ăn mòn kim loại thường gây hậu quả nào?,Làm kim loại mất khối lượng ngay lập tức về 0,Biến mọi kim loại thành vàng,Làm kim loại tăng độ bền vô hạn,Làm kim loại bị hư hỏng dần
+120,"Trong hoạt động Ngày Chủ nhật xanh, đoàn viên thu gom pin cũ và hướng dẫn sinh viên không vứt pin lẫn với rác sinh hoạt. Một lý do quan trọng là pin có thể chứa các chất gây hại, nếu rò rỉ ra môi trường sẽ ảnh hưởng đất và nước. Cách xử lý phù hợp nhất với pin cũ là gì?",Vứt xuống cống để trôi đi,Bẻ pin ra để xem bên trong,Thu gom riêng và chuyển đến điểm xử lý đúng quy định,Đốt chung với lá cây khô
+121,Công tác Đoàn trong trường học thường hướng đến đối tượng trọng tâm nào?,Chỉ doanh nghiệp ngoài trường,"Thanh niên, đoàn viên, sinh viên",Chỉ học sinh tiểu học,Chỉ cán bộ đã nghỉ hưu
+122,Một chi đoàn muốn tổ chức hoạt động hiệu quả nên bắt đầu từ bước nào?,Xác định mục tiêu và đối tượng tham gia,Chỉ chọn hoạt động theo cảm tính,Bỏ qua phân công nhiệm vụ,Đăng bài tổng kết trước khi làm
+123,Nội dung nào phù hợp với công tác giáo dục lý tưởng cách mạng cho đoàn viên?,Khuyến khích thờ ơ với cộng đồng,"Tuyên truyền chủ trương, chính sách và giá trị sống tích cực",Tổ chức hoạt động không có mục tiêu,Chỉ tập trung vào hình thức
+124,"Trong một kế hoạch hoạt động, phần phân công nhiệm vụ giúp ích điều gì?",Làm cho kế hoạch khó hiểu hơn,Không có tác dụng quản lý,Làm rõ ai phụ trách việc gì và thời hạn hoàn thành,Thay thế hoàn toàn việc đánh giá kết quả
+125,Hoạt động tình nguyện của Đoàn nên bảo đảm nguyên tắc nào?,Chỉ làm để chụp hình,"Tự phát, không cần chuẩn bị","Thiết thực, an toàn, có ích cho cộng đồng",Không cần người phụ trách
+126,Một buổi sinh hoạt chi đoàn định kỳ thường cần có nội dung nào?,Chỉ phát quà không có mục tiêu,Không cần biên bản,"Thông tin tình hình, thảo luận và triển khai nhiệm vụ",Chỉ điểm danh rồi kết thúc
+127,"Khi đánh giá một hoạt động Đoàn, tiêu chí quan trọng là gì?",Chỉ tên hoạt động dài hay ngắn,"Mức độ đạt mục tiêu, số lượng tham gia và tác động thực tế",Chỉ màu sắc poster,Chỉ số lượng ảnh chụp
+128,Cán bộ Đoàn cần có phẩm chất nào?,Không cần giao tiếp,Làm việc tùy hứng,"Trách nhiệm, gương mẫu, biết lắng nghe","Thờ ơ, né tránh nhiệm vụ"
+129,Hoạt động học thuật do Đoàn tổ chức nên gắn với điều gì?,"Nhu cầu học tập, nghiên cứu và nghề nghiệp của sinh viên",Việc tăng số lượng văn bản không cần thiết,Chỉ mục tiêu trang trí sân khấu,Nội dung không liên quan người học
+130,"Trong Tháng Thanh niên, một Đoàn khoa dự kiến tổ chức chuỗi hoạt động gồm hội thảo nghề nghiệp, ngày tình nguyện, sân chơi học thuật và truyền thông về lối sống văn minh. Tuy nhiên, nguồn lực nhân sự có hạn, lịch học của sinh viên dày và kinh phí không quá lớn. Để kế hoạch khả thi, cách làm phù hợp nhất là gì?",Đợi đến ngày cuối mới quyết định toàn bộ nội dung,Chỉ đăng khẩu hiệu thay cho hoạt động thực tế,Tổ chức thật nhiều hoạt động nhưng không cần người phụ trách,"Ưu tiên hoạt động trọng tâm, phân công rõ người phụ trách, dự trù nguồn lực và thời gian"
+131,Biên bản họp chi đoàn có vai trò gì?,"Ghi nhận nội dung, ý kiến và kết luận cuộc họp",Thay thế toàn bộ kế hoạch năm,Chỉ dùng để trang trí hồ sơ,Không cần lưu trữ
+132,"Khi đoàn viên góp ý trái chiều trong cuộc họp, cán bộ Đoàn nên làm gì?",Bỏ qua mọi ý kiến khác mình,Ngắt lời ngay lập tức,Kết thúc họp không cần kết luận,"Lắng nghe, ghi nhận và điều phối thảo luận dân chủ"
+133,Một kế hoạch hoạt động tốt thường cần có phần nào?,"Mục đích, yêu cầu, nội dung, thời gian, phân công, kinh phí dự kiến",Chỉ có khẩu hiệu,Chỉ có ảnh minh họa,Chỉ có tên hoạt động
+134,Công tác phát triển đoàn viên cần chú trọng điều gì?,Chỉ dựa vào quen biết,Kết nạp tùy tiện không cần tiêu chuẩn,Không cần hồ sơ,"Bồi dưỡng nhận thức, theo dõi rèn luyện và bảo đảm đúng quy trình"
+135,Kênh truyền thông của Đoàn nên sử dụng ngôn ngữ như thế nào?,"Rõ ràng, tích cực, phù hợp đối tượng sinh viên",Khó hiểu và gây hiểu lầm,Càng dài càng tốt dù sai trọng tâm,Thiếu kiểm chứng thông tin
+136,Hoạt động 'Ngày Chủ nhật xanh' thường gắn với nội dung nào?,Thi học kỳ cuối khóa,"Bảo vệ môi trường, làm đẹp cảnh quan",Tuyển dụng nhân sự doanh nghiệp,Đánh giá tài chính cá nhân
+137,"Trong công tác Đoàn, việc nêu gương của cán bộ có ý nghĩa gì?",Làm giảm vai trò tập thể,Tạo niềm tin và động lực cho đoàn viên noi theo,Thay thế mọi quy chế,Chỉ mang tính hình thức
+138,Một chi đoàn có ít đoàn viên tham gia hoạt động. Giải pháp nào hợp lý nhất?,Chỉ trách đoàn viên mà không xem lại cách tổ chức,Ép buộc tham gia không giải thích,"Khảo sát nhu cầu, đổi mới nội dung, phân công phù hợp và truyền thông sớm",Hủy toàn bộ hoạt động lâu dài
+139,"Công tác kiểm tra, giám sát trong Đoàn nhằm mục đích gì?",Tăng thủ tục không cần thiết,Thay thế hoàn toàn công tác tuyên truyền,Ngăn đoàn viên tham gia hoạt động,Bảo đảm hoạt động đúng quy định và kịp thời điều chỉnh hạn chế
+140,"Một chi đoàn chuẩn bị tổ chức sinh hoạt chủ điểm về chuyển đổi số. Bí thư chi đoàn muốn buổi sinh hoạt không chỉ nghe báo cáo một chiều mà còn giúp đoàn viên hiểu cách ứng dụng công cụ số vào học tập, quản lý thời gian và làm việc nhóm. Phương án tổ chức nào phù hợp nhất?",Chỉ yêu cầu đoàn viên ký tên rồi ra về,"Kết hợp trình bày ngắn, thảo luận nhóm, ví dụ thực tế và phần cam kết hành động",Chỉ đọc văn bản dài trong toàn bộ buổi,Không cần chuẩn bị nội dung vì chủ đề quen thuộc
+141,Hồ sơ minh chứng hoạt động Đoàn thường nên có gì?,"Kế hoạch, hình ảnh, danh sách tham gia, bài truyền thông, báo cáo kết quả",Chỉ một biểu tượng cảm xúc,Không cần lưu bất kỳ tài liệu nào,Chỉ tên người phụ trách
+142,"Khi xây dựng chỉ tiêu năm học, Đoàn khoa nên dựa vào yếu tố nào?",Chỉ dựa vào màu poster,Sở thích cá nhân duy nhất của người viết,Một con số ngẫu nhiên,"Nhiệm vụ cấp trên, điều kiện thực tế và nhu cầu sinh viên"
+143,Hoạt động hướng nghiệp cho sinh viên CNTT nên ưu tiên nội dung nào?,"Kỹ năng nghề nghiệp, xu hướng công nghệ và kết nối doanh nghiệp",Chỉ trò chơi không liên quan nghề nghiệp,Không cần diễn giả,Chỉ trang trí sân khấu
+144,"Trong một hoạt động đông người, yếu tố nào cần được chuẩn bị để bảo đảm an toàn?","Phương án nhân sự, y tế, liên hệ khẩn cấp và kiểm soát rủi ro",Không cần phân luồng,Chỉ âm nhạc lớn,Chỉ quà tặng
+145,Công tác tuyên truyền của Đoàn cần tránh điều gì?,Nội dung tích cực,Thông điệp ngắn gọn,"Thông tin sai lệch, thiếu kiểm chứng hoặc gây hiểu nhầm",Thông tin rõ nguồn
+146,Sinh hoạt chi đoàn nên phát huy tinh thần nào?,Im lặng tuyệt đối,"Dân chủ, đoàn kết, trách nhiệm",Đối phó hình thức,Không cần tham gia ý kiến
+147,Một mô hình 'Mỗi đoàn viên một việc tốt' nên được triển khai như thế nào?,Không cần theo dõi,"Gắn với hành động nhỏ, thường xuyên, có ghi nhận và lan tỏa",Chỉ phát động một lần rồi bỏ,Chỉ yêu cầu báo cáo thành tích không có hành động
+148,"Sau khi kết thúc hoạt động, ban tổ chức nên làm gì?",Chỉ đăng ảnh không cần kết quả,"Tổng kết, rút kinh nghiệm, lưu minh chứng và tri ân lực lượng tham gia",Xóa toàn bộ dữ liệu,Không cần đánh giá
+149,Công tác phối hợp giữa Đoàn khoa và chi đoàn giúp ích gì?,"Tăng tính kết nối, thống nhất thông tin và hỗ trợ triển khai hoạt động",Làm hoạt động tách rời hơn,Giảm trách nhiệm tập thể,Không liên quan hiệu quả tổ chức
+150,"Trong một chiến dịch tình nguyện mùa hè, đội hình sinh viên đến hỗ trợ địa phương tổ chức lớp tin học cơ bản cho thiếu nhi. Khu vực tổ chức còn thiếu thiết bị, đường truyền mạng không ổn định và trình độ học viên không đồng đều. Để hoạt động đạt hiệu quả, việc chuẩn bị quan trọng nhất là gì?","Khảo sát trước điều kiện địa phương, chuẩn bị giáo án linh hoạt và phương án thiết bị dự phòng",Không cần liên hệ địa phương trước,Chỉ mang theo banner thật lớn,Dạy nội dung thật khó để tạo ấn tượng
+151,Người phụ trách truyền thông hoạt động cần kiểm tra gì trước khi đăng bài?,"Nội dung, chính tả, hình ảnh, thời gian, nguồn thông tin",Không cần duyệt,Chỉ màu nền ảnh,Chỉ số lượt thích dự đoán
+152,Đoàn viên tham gia hoạt động cộng đồng cần thể hiện thái độ nào?,Không tuân thủ phân công,"Tôn trọng, trách nhiệm, văn minh",Làm việc qua loa,"Thờ ơ, gây mất trật tự"
+153,Một hoạt động Đoàn có tính bền vững khi nào?,"Có mục tiêu lâu dài, kế thừa được kết quả và tạo tác động tích cực",Chỉ diễn ra để đủ số lượng,Không liên quan nhu cầu thực tế,Không có người theo dõi
+154,"Trong công tác quản lý đoàn viên, dữ liệu cần được cập nhật để làm gì?",Thay thế mọi hoạt động trực tiếp,Tăng khó khăn cho cán bộ,Chỉ để làm đẹp bảng tính,"Theo dõi tình hình, hỗ trợ phân công và đánh giá rèn luyện"
+155,Kỹ năng nào quan trọng với cán bộ Đoàn khi điều phối sự kiện?,Chỉ làm việc một mình,Không cần lắng nghe,"Lập kế hoạch, giao tiếp, xử lý tình huống và làm việc nhóm",Chỉ biết thiết kế ảnh
+156,Một buổi tập huấn cán bộ Đoàn nên ưu tiên điều gì?,Chỉ đọc danh sách tên,Chỉ chụp ảnh tập thể,Không cần phần trao đổi,"Kiến thức nghiệp vụ, kỹ năng tổ chức và tình huống thực hành"
+157,Hoạt động tuyên dương đoàn viên tiêu biểu có tác dụng gì?,Làm giảm động lực phấn đấu,Ghi nhận nỗ lực và lan tỏa gương tích cực,Chỉ tạo cạnh tranh tiêu cực,Không có ý nghĩa giáo dục
+158,"Khi xảy ra sự cố trong hoạt động, ban tổ chức nên ưu tiên điều gì?",Đổ lỗi ngay lập tức,"Bảo đảm an toàn, thông tin kịp thời và xử lý theo phương án đã chuẩn bị",Che giấu mọi thông tin cần thiết,Tiếp tục hoạt động bất chấp nguy hiểm
+159,"Trong quá trình xây dựng kế hoạch năm học, Ban Chấp hành Đoàn khoa nhận thấy nhiều hoạt động trước đây có số lượng tham gia cao nhưng tác động chưa rõ ràng, minh chứng lưu trữ chưa đầy đủ và phản hồi sinh viên chưa được phân tích. Để nâng cao chất lượng năm tới, hướng cải tiến phù hợp nhất là gì?","Thiết kế chỉ tiêu đo được, thu thập phản hồi, lưu minh chứng chuẩn và đánh giá sau hoạt động",Bỏ hoàn toàn phần tổng kết,Chỉ tăng số lượng hoạt động mà không đổi cách làm,Chỉ quan tâm hình thức truyền thông
+160,Một hoạt động Đoàn gắn với nghiên cứu khoa học nên khuyến khích sinh viên điều gì?,Không cần kiểm chứng thông tin,Tránh mọi ý tưởng mới,"Đặt câu hỏi, tìm tài liệu, thử nghiệm và trình bày kết quả",Sao chép nguyên văn tài liệu không trích nguồn
+161,Công tác Hội Sinh viên trong trường đại học thường hướng đến mục tiêu nào?,Chỉ tổ chức thi cho giảng viên,Không liên quan sinh viên,Chỉ quản lý tài sản cá nhân,"Đồng hành, hỗ trợ và phát huy sinh viên"
+162,Danh hiệu 'Sinh viên 5 tốt' thường gắn với việc rèn luyện toàn diện ở sinh viên. Nội dung nào phù hợp nhất?,"Đạo đức, học tập, thể lực, tình nguyện, hội nhập",Chỉ chiều cao cá nhân,Chỉ số bài đăng mạng xã hội,Chỉ điểm danh trên lớp
+163,Một Liên chi Hội muốn tăng sự tham gia của hội viên nên làm gì?,Chỉ gửi thông báo vào phút cuối,Tổ chức hoạt động xa rời sinh viên,Không cần lắng nghe phản hồi,"Khảo sát nhu cầu, thiết kế hoạt động gần gũi và truyền thông rõ ràng"
+164,Hoạt động hỗ trợ tân sinh viên nên tập trung vào điều gì?,Không cần hướng dẫn gì,Chỉ tổ chức cho sinh viên năm cuối,Chỉ yêu cầu nộp ảnh cá nhân,"Giúp sinh viên thích nghi môi trường học tập, kết nối bạn bè và nắm thông tin cần thiết"
+165,Chi hội mạnh thường có đặc điểm nào?,"Có lực lượng nòng cốt, sinh hoạt đều và gắn kết hội viên",Không có người phụ trách,Chỉ hoạt động khi bị nhắc,Không cần kế hoạch
+166,Công tác Hội cần phát huy vai trò nào của sinh viên?,"Chủ động, sáng tạo, trách nhiệm với cộng đồng",Thụ động và né tránh,Chỉ làm theo phong trào hình thức,Không cần học tập
+167,Một hoạt động chăm lo đời sống sinh viên có thể là hoạt động nào?,Chỉ trang trí bảng tên,Chỉ kiểm tra lỗi chính tả,"Hỗ trợ học bổng, vé xe, tư vấn tâm lý hoặc kỹ năng",Không liên quan nhu cầu sinh viên
+168,"Câu lạc bộ, đội, nhóm trong Hội Sinh viên có vai trò gì?",Chỉ tăng thủ tục giấy tờ,"Tạo môi trường rèn luyện kỹ năng, sở thích và kết nối sinh viên",Thay thế hoàn toàn chương trình đào tạo,Không cần quản lý
+169,"Khi xét chọn gương sinh viên tiêu biểu, yếu tố nào cần được bảo đảm?","Công bằng, minh chứng rõ ràng và đúng tiêu chí",Chọn theo cảm tính,Chỉ chọn người quen,Không cần hồ sơ
+170,"Một Liên chi Hội dự kiến triển khai mô hình 'Tân sinh viên thích nghi nhanh' trong 6 tuần đầu năm học. Đối tượng tham gia là sinh viên năm nhất, nhiều bạn còn bỡ ngỡ về đăng ký học phần, câu lạc bộ, kỹ năng học đại học và cách liên hệ cố vấn. Phương án phù hợp nhất là gì?","Tổ chức chuỗi hướng dẫn ngắn, nhóm cố vấn đồng hành, tài liệu hỏi đáp và kênh hỗ trợ trực tuyến",Không cần người phụ trách vì tân sinh viên tự tìm hiểu,Chỉ tổ chức một buổi văn nghệ không có nội dung hỗ trợ,Chỉ gửi một poster chung rồi kết thúc
+171,Hội Sinh viên khi tổ chức hoạt động hội nhập quốc tế có thể triển khai nội dung nào?,Không cần chuẩn bị chủ đề,Chỉ yêu cầu im lặng trong lớp,Chỉ trang trí phòng học,"Sân chơi ngoại ngữ, giao lưu văn hóa, kỹ năng công dân toàn cầu"
+172,Hoạt động văn hóa đọc trong sinh viên có ý nghĩa gì?,"Khuyến khích thói quen đọc, tư duy phản biện và chia sẻ tri thức",Chỉ để trưng bày sách không ai đọc,Không liên quan phát triển bản thân,Làm giảm nhu cầu học tập
+173,"Khi tổ chức hoạt động Hội, việc lấy phản hồi hội viên giúp gì?",Làm mất toàn bộ giá trị hoạt động,Cải tiến nội dung và đánh giá mức độ đáp ứng nhu cầu,Chỉ để tăng số biểu mẫu,Không có ý nghĩa
+174,Một hoạt động rèn luyện thể lực cho sinh viên có thể là gì?,Không cần vận động,Chỉ làm bài kiểm tra giấy,"Hội thao, chạy bộ, bóng rổ hoặc ngày vận động",Chỉ học thuộc khẩu hiệu
+175,Công tác Hội ở cấp chi hội cần chú trọng điều gì?,Chỉ chờ cấp trên làm thay,"Nắm bắt hội viên, kết nối tập thể và triển khai phong trào phù hợp",Không cần sinh hoạt,Không cần ghi nhận ý kiến
+176,"Khi truyền thông hoạt động Hội, thông điệp nên như thế nào?",Gây hiểu lầm,Không nêu nội dung chính,"Gần gũi, rõ lợi ích tham gia và có thông tin đăng ký cụ thể","Mơ hồ, thiếu thời gian địa điểm"
+177,Hoạt động tình nguyện của Hội Sinh viên nên hướng đến điều gì?,Nhu cầu cộng đồng và sự trưởng thành của sinh viên,Không cần an toàn,Chỉ hình thức bên ngoài,Không cần phối hợp địa phương
+178,Việc bồi dưỡng cán bộ Hội kế thừa có ý nghĩa gì?,Làm gián đoạn hoạt động,Không cần thiết,Bảo đảm sự liên tục và nâng cao chất lượng tổ chức,Chỉ dành cho người ngoài trường
+179,Một chi hội muốn xây dựng tinh thần đoàn kết nên ưu tiên hoạt động nào?,Chỉ nhắc nhở bằng văn bản,"Sinh hoạt giao lưu, làm việc nhóm và hỗ trợ học tập",Tách hội viên thành các nhóm không giao tiếp,Không cần gặp gỡ
+180,"Trong chương trình tuyên dương Sinh viên 5 tốt cấp khoa, ban tổ chức muốn hoạt động không chỉ dừng ở trao giấy chứng nhận mà còn lan tỏa kinh nghiệm rèn luyện cho sinh viên khác. Cách làm nào phù hợp nhất?",Không cần giới thiệu thành tích,"Kết hợp tuyên dương với tọa đàm chia sẻ kinh nghiệm, bài truyền thông và kết nối cố vấn",Chỉ đọc tên thật nhanh rồi kết thúc,Chỉ đăng danh sách không có nội dung lan tỏa
+181,Một hoạt động hỗ trợ học tập của Hội có thể là gì?,"Nhóm học tập, chia sẻ phương pháp học, mentor môn khó",Không liên quan học tập,Chỉ kiểm tra trang phục,Chỉ tổ chức ăn uống
+182,"Khi hội viên gặp khó khăn, tổ chức Hội nên làm gì?",Phớt lờ hoàn toàn,"Lắng nghe, kết nối nguồn hỗ trợ phù hợp và bảo mật thông tin cần thiết",Công khai mọi thông tin riêng tư,Chỉ yêu cầu tự giải quyết
+183,Mô hình 'Chi hội chủ động' nhấn mạnh điều gì?,Mọi hoạt động đều chờ cấp trên,Chi hội không cần làm gì,"Chi hội tự nắm nhu cầu, đề xuất hoạt động và chịu trách nhiệm triển khai",Không cần hội viên tham gia
+184,Hoạt động giao lưu doanh nghiệp trong công tác Hội giúp sinh viên điều gì?,Không liên quan tương lai nghề nghiệp,"Hiểu nghề nghiệp, kỹ năng cần có và cơ hội thực tập",Chỉ tăng thời lượng giải lao,Chỉ để chụp ảnh
+185,"Khi xây dựng đội ngũ cộng tác viên Hội, cần chú trọng điều gì?","Tuyển chọn, hướng dẫn, phân công và ghi nhận đóng góp",Không cần tập huấn,Chỉ thêm vào nhóm chat không giao việc,Không cần đánh giá
+186,Một sân chơi ngoại ngữ cho sinh viên nên thiết kế ra sao?,Không cho sinh viên nói,"Có chủ đề gần gũi, hoạt động tương tác và khuyến khích sử dụng ngoại ngữ",Không cần luật chơi,Chỉ bắt buộc đọc từ điển
+187,Công tác Hội cần phối hợp với Đoàn khi nào?,Chỉ khi không có kế hoạch,Chỉ để tăng giấy tờ,Không bao giờ phối hợp,"Khi hoạt động cần nguồn lực chung, mục tiêu chung hoặc cùng phục vụ sinh viên"
+188,"Khi tổ chức hoạt động lớn, ban điều hành Hội cần quản lý rủi ro nào?",Không cần phương án dự phòng,Chỉ màu áo đồng phục,Chỉ kiểu chữ poster,"An toàn, thời tiết, nhân sự, truyền thông và tài chính"
+189,"Trong một chương trình hỗ trợ sinh viên khó khăn về quê ăn Tết, Liên chi Hội nhận được nhiều hồ sơ đăng ký hơn số suất hỗ trợ hiện có. Để bảo đảm tính nhân văn và công bằng, phương án xét chọn phù hợp nhất là gì?",Chỉ chọn người quen biết,"Xây dựng tiêu chí rõ ràng, xác minh thông tin cần thiết và công khai quy trình xét chọn",Không thông báo kết quả cho ai,Chọn ngẫu nhiên theo cảm xúc của một người
+190,Hoạt động 'Sinh viên khỏe' thường gắn với tiêu chí nào trong rèn luyện sinh viên?,Tình nguyện tốt duy nhất,Hội nhập tốt duy nhất,Học tập tốt duy nhất,Thể lực tốt
+191,Một bài truyền thông về hoạt động Hội nên có thông tin cơ bản nào?,Không cần thời gian,Chỉ một câu cảm thán,"Tên hoạt động, thời gian, địa điểm, đối tượng, cách đăng ký",Chỉ ảnh không chữ
+192,Vai trò của Ban Chấp hành Liên chi Hội là gì?,"Điều phối, triển khai phong trào và chăm lo hội viên trong phạm vi đơn vị",Không liên quan hội viên,Chỉ quản lý điểm thi học phần,Thay thế giảng viên giảng dạy
+193,Một hoạt động phát triển kỹ năng mềm nên giúp sinh viên rèn luyện gì?,"Giao tiếp, làm việc nhóm, quản lý thời gian, giải quyết vấn đề",Không cần thực hành,Chỉ ghi nhớ mật khẩu,Chỉ tô màu biểu mẫu
+194,"Khi tổ chức cuộc thi học thuật, Hội cần bảo đảm điều gì?",Chỉ trao giải cho người quen,Không công bố tiêu chí,Không cần luật thi,"Thể lệ rõ ràng, ban giám khảo phù hợp, tiêu chí chấm minh bạch"
+195,Một chương trình đồng hành nghề nghiệp nên có phần nào?,Chỉ điểm danh,Không cần nội dung nghề nghiệp,Chỉ phát nhạc nền,"Chia sẻ chuyên môn, hỏi đáp, kết nối nhà tuyển dụng và định hướng kỹ năng"
+196,Hội viên tích cực có thể đóng góp bằng cách nào?,Chỉ phê bình mà không xây dựng,Từ chối mọi nhiệm vụ,Không hợp tác,"Tham gia hoạt động, đề xuất ý tưởng, hỗ trợ tổ chức và lan tỏa giá trị tốt đẹp"
+197,"Khi lưu trữ minh chứng hoạt động Hội, cách làm nào tốt nhất?",Lưu rải rác không tên file,Xóa ngay sau hoạt động,Chỉ nhớ trong đầu,"Sắp xếp theo thời gian, loại hoạt động, có ảnh, danh sách, link và báo cáo"
+198,Hoạt động chăm sóc sức khỏe tinh thần cho sinh viên nên chú ý điều gì?,Ép sinh viên công khai vấn đề cá nhân,Chỉ xem đây là chuyện đùa,Đưa lời khuyên tùy tiện thiếu trách nhiệm,"Tạo không gian an toàn, tôn trọng, có chuyên gia hoặc kênh hỗ trợ phù hợp"
+199,"Trong giai đoạn chuyển giao nhân sự Liên chi Hội, ban cũ cần bàn giao kế hoạch, tài khoản truyền thông, hồ sơ hoạt động, danh sách liên hệ và kinh nghiệm xử lý tình huống cho ban mới. Nếu không bàn giao đầy đủ, hoạt động có thể bị gián đoạn hoặc lặp lại sai sót cũ. Việc bàn giao này thể hiện nguyên tắc nào?",Cạnh tranh cá nhân trong nội bộ,Che giấu thông tin để ban mới tự xử lý,"Kế thừa, liên tục và trách nhiệm trong tổ chức Hội",Tự phát và không cần quy trình
+200,Một chương trình Hội thành công nên tạo ra kết quả nào?,Chỉ có báo cáo dài nhưng không ai tham gia,Không cần tác động thực tế,Chỉ có hình thức bên ngoài,"Sinh viên được hỗ trợ, được rèn luyện và có trải nghiệm tích cực"
